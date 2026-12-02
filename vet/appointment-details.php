@@ -1,0 +1,1 @@
+<?php $title='Appointment Details';require_once '../partials/header.php';require '_guard.php';?><div class="dash-card"><h2>Appointment details</h2><p class="muted">Open an appointment from the vet appointment list to review its pet and owner context.</p><a class="btn-primary" href="appointments.php">Back to appointments</a></div><?php require '../partials/footer.php';?>

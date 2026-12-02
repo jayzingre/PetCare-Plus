@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../config/app.php';require_login();if(user()['role']!=='admin'){http_response_code(403);exit('Admin access only.');}

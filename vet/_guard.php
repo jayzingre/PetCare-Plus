@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../config/app.php';require_login();if(user()['role']!=='vet'){http_response_code(403);exit('Veterinarian access only.');}$st=db()->prepare('SELECT id FROM veterinarians WHERE user_id=?');$st->execute([user()['id']]);$vid=(int)$st->fetchColumn();

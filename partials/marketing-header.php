@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/../config/app.php'; $logged=user(); ?>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=e($title??'PetCare+')?></title><link rel="stylesheet" href="assets/marketing.css"></head><body>
+<header class="mnav"><div class="mc mnavin"><a class="mlogo" href="index.php">PETCARE</a><nav class="mlinks"><a href="index.php">Home</a><a href="about.php">About Us</a><a href="services.php">Services</a><a href="blog.php">Blog</a><a href="doctors.php">Doctors</a><a href="shop.php">Shop</a></nav><a class="mnavbtn" href="appointments.php">Book a Call</a></div></header>

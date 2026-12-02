@@ -1,0 +1,1 @@
+<?php header('Location: my-pets.php#add');exit;

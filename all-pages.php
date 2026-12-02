@@ -1,0 +1,4 @@
+<?php require_once 'config/app.php'; $title='All Pages'; include 'partials/header.php'; ?>
+<div class="hero"><h2>PetCare+ workspace</h2><p>All major pages and tools in one place.</p></div>
+<div class="products"><?php $pages=[['Dashboard','dashboard.php','🏠'],['My Pets','my-pets.php','🐾'],['Vet Care','appointments.php','🩺'],['Reminders','reminders.php','🔔'],['Medical Records','medical-records.php','📋'],['Pet Shop','shop.php','🛍️'],['Orders','orders.php','📦'],['Emergency','emergency.php','🚑'],['PawCare AI','pet-ai.php','✨'],['Profile','profile.php','👤'],['Services','services.php','💙'],['About Us','about.php','🐶'],['FAQ','faq.php','❓'],['Contact','contact.php','✉️'],['Care Journey','care-journey.php','➜'],['Pet Care Journal','blog.php','📝']]; foreach($pages as $p): ?><a class="card" href="<?=$p[1]?>"><div class="peticon"><?=$p[2]?></div><h3><?=$p[0]?></h3><p class="muted">Open page →</p></a><?php endforeach; ?></div>
+<?php include 'partials/footer.php'; ?>

@@ -1,0 +1,1 @@
+<?php require_once 'config/app.php';require_login();$id=(int)($_GET['id']??0);db()->prepare("UPDATE appointments SET status='Cancelled' WHERE id=? AND user_id=?")->execute([$id,user()['id']]);flash('Appointment cancelled.');header('Location: appointments.php');exit;

@@ -1,0 +1,1 @@
+<?php $title='Saved Addresses';require_once 'partials/header.php';require_login();?><div class="dash-card"><h2>Saved addresses</h2><p class="muted">Delivery addresses are stored with completed orders. Use Checkout to add a new delivery address.</p><a class="btn-primary" href="shop.php">Shop now</a></div><?php require 'partials/footer.php';?>

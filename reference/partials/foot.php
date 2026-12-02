@@ -1,0 +1,1 @@
+<footer class="footer"><span>© <?=date('Y')?> PetCare+ · Video-inspired reference screens</span><span><a href="index.php">All screens</a> · <a href="../../index.php">Main website</a></span></footer></div><div class="toast" id="toast"></div><script src="assets/slides.js"></script></body></html>
